@@ -8,3 +8,5 @@ KONTROLA MONTAZU OFFLINE - iPHONE
 6. Raport PDF: Podsumowanie > Eksport PDF. W oknie drukowania iOS zapisz/udostepnij PDF.
 
 UWAGA: to aplikacja PWA, a nie plik IPA z App Store. Nie ma synchronizacji z chmura ani kopii zapasowej.
+
+AKTUALIZACJA V2: Zastap wszystkie pliki w repozytorium GitHub. Na iPhonie otworz adres w Safari przy internecie, odswiez strone i uruchom ponownie aplikacje z ikony. Nowy eksport PDF generuje plik lokalnie, nastepnie otwiera udostepnianie iOS lub pobieranie. Dolny pasek: Glowna, Wstecz, Dalej, Wynik.
