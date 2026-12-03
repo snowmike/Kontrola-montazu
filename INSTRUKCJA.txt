@@ -1,0 +1,10 @@
+KONTROLA MONTAZU OFFLINE - iPHONE
+
+1. Wgraj zawartosc tego ZIP na hosting HTTPS (np. GitHub Pages). Nie otwieraj index.html z aplikacji Pliki: tryb offline PWA wymaga pierwszego uruchomienia przez HTTPS.
+2. Otworz adres strony w Safari na iPhonie, gdy masz internet.
+3. W Safari wybierz Udostepnij > Dodaj do ekranu poczatkowego.
+4. Uruchom ikone aplikacji raz przy dostepie do internetu, aby zapisac pliki do pamieci podrecznej.
+5. Potem aplikacja dziala offline. Dane i historia sa lokalne w pamieci aplikacji Safari. Nie usuwaj danych witryny ani aplikacji bez kopii raportow.
+6. Raport PDF: Podsumowanie > Eksport PDF. W oknie drukowania iOS zapisz/udostepnij PDF.
+
+UWAGA: to aplikacja PWA, a nie plik IPA z App Store. Nie ma synchronizacji z chmura ani kopii zapasowej.

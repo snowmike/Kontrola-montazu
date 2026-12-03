@@ -1,0 +1,1 @@
+{"name": "Kontrola montażu Offline", "short_name": "Kontrola", "start_url": "./index.html", "scope": "./", "display": "standalone", "background_color": "#eaf1f5", "theme_color": "#103e59", "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]}
