@@ -1,2 +1,2 @@
-WERSJA 4: Poprawiony czytelny raport PDF. Komentarze dla TAK/NIE/N/D oraz komentarz ostatniego pytania sa przenoszone na kolejna strone, jesli zabraknie miejsca.
-AKTUALIZACJA: Rozpakuj ZIP, zastap pliki na GitHub Pages i Commit changes. Otworz strone w Safari przy internecie, odswiez, a nastepnie otworz aplikacje z ikony. Przed aktualizacja zachowaj wazne raporty.
+WERSJA 5: Logo MARBO TECHNOLOGY w prawym gornym rogu PIERWSZEJ strony raportu PDF. Zachowano czytelny uklad, komentarze i nawigacje.
+AKTUALIZACJA: Rozpakuj ZIP, wgraj WSZYSTKIE pliki do katalogu glownego repozytorium GitHub Pages (w tym logo-marbo.png), zatwierdz Commit changes. Otworz strone w Safari z internetem, odswiez, potem uruchom aplikacje z ikony.
