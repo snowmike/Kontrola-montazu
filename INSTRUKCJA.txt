@@ -1,2 +1,2 @@
-WERSJA 6: Dodano pola Wizytacja od i Wizytacja do, widoczne w formularzu i PDF. Logo MARBO jest osadzone bezpośrednio w index.html, więc nie wymaga osobnego pobierania podczas eksportu offline.
-Wgraj wszystkie pliki z ZIP do głównego katalogu GitHub Pages, zastąp istniejące i kliknij Commit changes. Otwórz aplikację online w Safari i odśwież, aby pobrać aktualizację. Zachowaj ważne raporty przed zmianami.
+WERSJA 7: Usunięto pole Data wizyty (dotychczasowa) oraz datę wygenerowania raportu z PDF. Pozostają pola Wizytacja od / Wizytacja do i okres wizytacji w raporcie. Logo MARBO jest osadzone w aplikacji.
+Aktualizacja: zastąp pliki na GitHub Pages, zatwierdź Commit changes, odśwież stronę w Safari przy internecie i uruchom ponownie ikonę aplikacji.
