@@ -1,2 +1,1 @@
-WERSJA 7: Usunięto pole Data wizyty (dotychczasowa) oraz datę wygenerowania raportu z PDF. Pozostają pola Wizytacja od / Wizytacja do i okres wizytacji w raporcie. Logo MARBO jest osadzone w aplikacji.
-Aktualizacja: zastąp pliki na GitHub Pages, zatwierdź Commit changes, odśwież stronę w Safari przy internecie i uruchom ponownie ikonę aplikacji.
+WERSJA 8: Zapis wizyty o tej samej nazwie projektu nadpisuje poprzedni wpis po potwierdzeniu. Dolny przycisk Nowy raport tworzy pusty formularz, nie kasując historii. Zachowano komentarze, 95 pytań, zakres dat i logo PDF. Zastąp wszystkie pliki na GitHub Pages i odśwież aplikację online w Safari. Przed aktualizacją zachowaj ważne raporty PDF.
