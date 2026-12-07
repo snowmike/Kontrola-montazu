@@ -1,1 +1,2 @@
-Wersja 3: Komentarz pod każdym pytaniem, niezależnie od odpowiedzi TAK/NIE/N/D. Zapis lokalny i raport PDF obejmują wszystkie komentarze. Rozpakuj ZIP, zastąp pliki na GitHub Pages i zatwierdź zmiany. Po publikacji odśwież aplikację online w Safari i ponownie otwórz ikonę. Przed aktualizacją zachowaj ważne raporty PDF.
+WERSJA 4: Poprawiony czytelny raport PDF. Komentarze dla TAK/NIE/N/D oraz komentarz ostatniego pytania sa przenoszone na kolejna strone, jesli zabraknie miejsca.
+AKTUALIZACJA: Rozpakuj ZIP, zastap pliki na GitHub Pages i Commit changes. Otworz strone w Safari przy internecie, odswiez, a nastepnie otworz aplikacje z ikony. Przed aktualizacja zachowaj wazne raporty.
