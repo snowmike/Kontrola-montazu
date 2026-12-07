@@ -1,2 +1,2 @@
-WERSJA 5: Logo MARBO TECHNOLOGY w prawym gornym rogu PIERWSZEJ strony raportu PDF. Zachowano czytelny uklad, komentarze i nawigacje.
-AKTUALIZACJA: Rozpakuj ZIP, wgraj WSZYSTKIE pliki do katalogu glownego repozytorium GitHub Pages (w tym logo-marbo.png), zatwierdz Commit changes. Otworz strone w Safari z internetem, odswiez, potem uruchom aplikacje z ikony.
+WERSJA 6: Dodano pola Wizytacja od i Wizytacja do, widoczne w formularzu i PDF. Logo MARBO jest osadzone bezpośrednio w index.html, więc nie wymaga osobnego pobierania podczas eksportu offline.
+Wgraj wszystkie pliki z ZIP do głównego katalogu GitHub Pages, zastąp istniejące i kliknij Commit changes. Otwórz aplikację online w Safari i odśwież, aby pobrać aktualizację. Zachowaj ważne raporty przed zmianami.
