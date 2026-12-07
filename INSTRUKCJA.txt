@@ -1,12 +1,1 @@
-KONTROLA MONTAZU OFFLINE - iPHONE
-
-1. Wgraj zawartosc tego ZIP na hosting HTTPS (np. GitHub Pages). Nie otwieraj index.html z aplikacji Pliki: tryb offline PWA wymaga pierwszego uruchomienia przez HTTPS.
-2. Otworz adres strony w Safari na iPhonie, gdy masz internet.
-3. W Safari wybierz Udostepnij > Dodaj do ekranu poczatkowego.
-4. Uruchom ikone aplikacji raz przy dostepie do internetu, aby zapisac pliki do pamieci podrecznej.
-5. Potem aplikacja dziala offline. Dane i historia sa lokalne w pamieci aplikacji Safari. Nie usuwaj danych witryny ani aplikacji bez kopii raportow.
-6. Raport PDF: Podsumowanie > Eksport PDF. W oknie drukowania iOS zapisz/udostepnij PDF.
-
-UWAGA: to aplikacja PWA, a nie plik IPA z App Store. Nie ma synchronizacji z chmura ani kopii zapasowej.
-
-AKTUALIZACJA V2: Zastap wszystkie pliki w repozytorium GitHub. Na iPhonie otworz adres w Safari przy internecie, odswiez strone i uruchom ponownie aplikacje z ikony. Nowy eksport PDF generuje plik lokalnie, nastepnie otwiera udostepnianie iOS lub pobieranie. Dolny pasek: Glowna, Wstecz, Dalej, Wynik.
+Wersja 3: Komentarz pod każdym pytaniem, niezależnie od odpowiedzi TAK/NIE/N/D. Zapis lokalny i raport PDF obejmują wszystkie komentarze. Rozpakuj ZIP, zastąp pliki na GitHub Pages i zatwierdź zmiany. Po publikacji odśwież aplikację online w Safari i ponownie otwórz ikonę. Przed aktualizacją zachowaj ważne raporty PDF.
